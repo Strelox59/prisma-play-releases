@@ -17,6 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/Strelox59/prisma-play-releases/releases/latest"><b>⬇️ Télécharger Prisma Play</b></a>
+  &nbsp;·&nbsp; <a href="https://strelox59.github.io/prisma-play-releases/">Site web</a>
 </p>
 
 <p align="center">
